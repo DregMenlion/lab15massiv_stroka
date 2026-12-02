@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="lab15massiv_stroka/lab15massiv_stroka.vcxproj" />
+</Solution>
